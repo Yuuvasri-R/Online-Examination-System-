@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225230313    
+# Name: Yuuvasri R
+# Date:01.12.2026
 
 
 # AIM:
@@ -38,9 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
-
-
-
+<img width="827" height="891" alt="u6" src="https://github.com/user-attachments/assets/128bec01-8846-4702-94cc-df17e68b1fe0" />
 
 
 # CLASS DIAGRAM
@@ -56,8 +54,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
-
-
+<img width="1130" height="723" alt="c6" src="https://github.com/user-attachments/assets/52ee530c-6b1a-4b6a-a46e-c8e27778c38d" />
 
 # COMMUNICTION DIAGRAM:
 
@@ -65,7 +62,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
-
+<img width="1272" height="878" alt="Screenshot 2026-11-01 210705" src="https://github.com/user-attachments/assets/dfe17158-1942-4e19-8f52-8aa2721829e2" />
 
 
 # PACKAGE DIAGRAM:
@@ -76,10 +73,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
-
-
-
-
+<img width="1175" height="771" alt="Screenshot 2026-11-03 142640" src="https://github.com/user-attachments/assets/70d57b16-93fa-4f79-b0b7-f87bd7dbda0a" />
 
 
 
@@ -95,8 +89,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-
-
+<img width="1023" height="896" alt="image" src="https://github.com/user-attachments/assets/0a13f930-7208-4497-b681-28900a6eed50" />
 
 
 # SEQUENCE DIAGRAM
@@ -116,9 +109,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
-
-
-
+<img width="1250" height="878" alt="Screenshot 2026-11-03 083235" src="https://github.com/user-attachments/assets/4da0898b-b5d6-47f8-b201-5cb7c10d0fd1" />
 
 
 # RESULT
